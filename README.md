@@ -10,4 +10,12 @@ Repo link: [`hacking-non-stationary-GPs/`](hacking-non-stationary-GPs/)
 
 Blog post link: [Hacking Non-Stationary Gaussian Processes](https://posgeo.wordpress.com/2025/03/25/hacking-non-stationary-gaussian-processes/)
 
+### Using NeuralOperator for Geophysical Surrogate Modeling
+
+![summary_3d-10 (dragged)](https://github.com/user-attachments/assets/91b17dec-ace8-4c73-9071-bcec91149875)
+
+Repo link: [`neural-operator-geophysics/`](neural-operator-geophysics/)
+
+Blog post link: [Using NeuralOperator for Geophysical Surrogate Modeling](https://posgeo.wordpress.com/2026/02/13/using-neuraloperator-for-geophysical-surrogate-modeling/)
+
 ### (Other Posts to be Added!)
