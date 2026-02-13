@@ -12,7 +12,7 @@ Blog post link: [Hacking Non-Stationary Gaussian Processes](https://posgeo.wordp
 
 ### Using NeuralOperator for Geophysical Surrogate Modeling
 
-![summary_3d-10 (dragged)](https://github.com/user-attachments/assets/91b17dec-ace8-4c73-9071-bcec91149875)
+![summary_3d-10 (dragged) copy](https://github.com/user-attachments/assets/71ed57a2-d3ae-4985-9b1c-9d0152fe2c83)
 
 Repo link: [`neural-operator-geophysics/`](neural-operator-geophysics/)
 
